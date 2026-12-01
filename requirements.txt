@@ -1,0 +1,11 @@
+# Core libraries (versions intentionally unpinned; tested versions unavailable)
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
+scikit-learn
+nltk
+spacy
+lightgbm
+jupyter

@@ -1,0 +1,4 @@
+# Optional experiment; may require substantial downloads/compute
+-r requirements.txt
+torch
+transformers
